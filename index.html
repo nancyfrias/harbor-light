@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harbor Light Community Center</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+
+    .center-and-space-content {
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="center-and-space-content">
+    <img src="logo.jpg" alt="Harbor Light Community Center Logo" width="150">
+    <h1>Harbor Light Community Center</h1>
+    <p>Welcome! Supporting and connecting our community.</p>
+  </header>
+
+  <!-- NAV -->
+  <nav role="navigation" class="center-and-space-content">
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#events">Join Our Events</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- IMAGEN DECORATIVA -->
+  <div class="center-and-space-content">
+    <img src="decorative-banner.jpg" alt="" aria-hidden="true">
+  </div>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Harbor Light Community Center is dedicated to improving lives through education,
+        support services, and community engagement.
+      </p>
+
+      <img src="community-center.jpg" alt="Harbor Light Community Center People">
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>
+        We offer tutoring, health programs, youth activities, and support for families and seniors.
+      </p>
+    </section>
+
+    <!-- EVENTS + SCHEMA -->
+    <section id="events" itemscope itemtype="http://schema.org/Event">
+      <h2>Join Our Events</h2>
+
+      <p itemprop="description">
+        <strong>Annual Summer Festival</strong><br>
+        Date:
+        <time itemprop="startDate" datetime="2050-06-15T17:00">
+          June 15, 2050 at 5:00 PM
+        </time>
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="center-and-space-content">
+    <h2>Contact Us</h2>
+
+    <p>Email:
+      <a href="mailto:info@harborlight.com">
+        info@harborlight.com
+      </a>
+    </p>
+
+    <p>Phone: (555) 123-4567</p>
+    <p>Address: 123 Harbor Street</p>
+
+    <p>&copy; 2050 Harbor Light Community Center</p>
+  </footer>
+
+</body>
+</html>
